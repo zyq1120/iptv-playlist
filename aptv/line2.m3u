@@ -453,3 +453,9 @@ http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
 http://173.208.234.146/live/vlaqgy.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-剧集",福建电视剧
 http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-id="" group-title="英国-音乐",Totalmusic
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="英国-纪录",Animal Planet
+http://27.124.71.27/Animal_Planet/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="英国-教育",English Club TV
+https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
