@@ -467,3 +467,7 @@ http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="奥地利-综合",RTV
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
+#EXTINF:-1 tvg-id="" group-title="印度-音乐",B4U Music
+https://cdn.pishow.tv/ott/live/419/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="巴西-音乐",Chroma TV
+https://astatv.karaa.web.id/api/s/312.m3u8
