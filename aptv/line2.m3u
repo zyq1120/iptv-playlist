@@ -465,3 +465,5 @@ http://198.204.228.26/live/cetv3.m3u8
 http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 #EXTINF:-1 tvg-id="" group-title="意大利-综合",Esperia TV
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="奥地利-综合",RTV
+https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
