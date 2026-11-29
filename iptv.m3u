@@ -2863,3 +2863,35 @@ https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="英国-教育",English Club TV
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" group-title="法国-音乐",Mezzo
+http://s7.merlive.am/Mezzo/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",Niederbayern TV
+https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",Niederbayern TV Deggendorf & Straubing
+https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",Niederbayern TV Landshut
+https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",OK Flensburg
+https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",One
+https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",RTL Zwei
+https://s6.hopslan.com/rtl2q/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",RTLup
+https://s6.hopslan.com/rtltupz/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",Sachsen Eins
+https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",TV Ingolstadt
+https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-综合",Voxup
+https://s6.hopslan.com/voxupz/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-音乐",Adria Music Television
+https://adriaapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-音乐",Lausitzwelle
+https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
+#EXTINF:-1 tvg-id="" group-title="德国-音乐",One Adria
+https://oneadriaapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="德国-纪录",kabel eins Doku
+https://s6.hopslan.com/dokuX/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="加拿大-综合",NTV+
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
