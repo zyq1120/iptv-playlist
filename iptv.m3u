@@ -2895,3 +2895,149 @@ https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 https://s6.hopslan.com/dokuX/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="加拿大-综合",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-新闻",City News 24/7
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-2Mbps.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-新闻",RCTV Sangbad
+http://94.136.188.21:8000/live/rctvsangbad/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-新闻",RT DE
+https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Animax
+http://125.227.210.55:3056/VideoInput/play.ts
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Cula4
+http://41.180.140.146:4200/bysid/2106
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",HAHA TV
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Los Simpson
+http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Nickelodeon Latin America
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 tvg-id="" group-title="国际-少儿",Nicktoons CEE
+http://88.212.15.50/live/test_nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",CT Sport
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 2
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 3
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 4
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 5
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 6
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 7
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Canal+ Sport 8
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",CricBuzz
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/2494.ts
+#EXTINF:-1 tvg-id="" group-title="国际-体育",DSports 2
+http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Digi Sport 1 🇷🇴
+http://91.201.172.14:35005/
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Digi Sport 2
+http://91.201.172.14:35006/
+#EXTINF:-1 tvg-id="" group-title="国际-体育",ESPN 6
+http://38.226.49.253:8000/play/a05p/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",ESPN PREMIUM CHI
+http://186.33.40.97:8789/play/22
+#EXTINF:-1 tvg-id="" group-title="国际-体育",ESPN S2
+http://186.33.40.97:8789/play/20
+#EXTINF:-1 tvg-id="" group-title="国际-体育",El PuertoTV
+https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Euro Sport 1 Romania
+http://89.44.231.73:7000/eurosport
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Euro Sport 2 Romania
+http://89.44.231.73:7000/eurosport2
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Eurosport 2 Bulgaria
+http://213.91.179.28:8000/play/a04b
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Eurosport 4K Czechia
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Fast&FunBox
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Golf Channel Latin America
+http://15.204.246.24:8080/GolfChannelHD/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",INFO SPORTS 1
+http://99.27.51.147:8080/Infosport/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Kanal1 Sport
+http://88.212.15.50/live/test_arenasport/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Kanal1 XTRA
+http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Max Sport 1
+http://213.91.179.28:8000/play/a0as
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Max Sport 3
+http://213.91.179.28:8000/play/a0ar
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Max Sport 4
+http://213.91.179.28:8000/play/a05n
+#EXTINF:-1 tvg-id="" group-title="国际-体育",ON Sports
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+#EXTINF:-1 tvg-id="" group-title="国际-体育",ON Sports+
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+#EXTINF:-1 tvg-id="" group-title="国际-体育",PTV Sports
+http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/89.ts
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Persiana Fight
+https://fighthls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Prima Sport Czechia
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Setanta Sport
+http://217.174.225.146/hls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Sony Sports Ten 3 HD Hindi
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
+#EXTINF:-1 tvg-id="" group-title="国际-体育",T Sports
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+#EXTINF:-1 tvg-id="" group-title="国际-体育",TNT Sports Premium
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Turkmenistan Sport
+http://217.174.225.146/legacyhls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Voyo Events
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Willow 2
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
+#EXTINF:-1 tvg-id="" group-title="国际-体育",Win Sports 2
+http://190.60.37.118:4000/play/a0bw
+#EXTINF:-1 tvg-id="" group-title="国际-电影",EN | FX2
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",FILMBOX+ Festival
+https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",FX 1 Movies
+https://fxtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",Golden Premier 2
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 tvg-id="" group-title="国际-电影",Grand Cinema
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",HBO
+http://31.43.191.125:8080/restream/restream/34571
+#EXTINF:-1 tvg-id="" group-title="国际-电影",HBO Sur ²
+http://45.188.229.33:8000/play/a12r/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",MyTime Movie Network Brazil
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist360p.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",Pro Arena
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-id="" group-title="国际-电影",SNB Cinema
+http://103.182.83.246/hls/snbcinema.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-电影",Star Movies
+http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5
+#EXTINF:-1 tvg-id="" group-title="国际-电影",Vivacom Arena
+http://213.91.179.28:8000/play/a053
+#EXTINF:-1 tvg-id="" group-title="国际-综合",1+1 International
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Amar Bangla
+http://103.172.152.218:8086/0.ts
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Balurghat TV
+http://94.136.188.21:8000/live/rctvdemo/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",CETV-3
+http://192.151.150.154/live/cetv3.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",CETV-3
+http://198.204.228.26/live/cetv3.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Colors Bangla
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Cozi TV
+http://173.225.32.123/Cozi-2358/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Desh TV
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="国际-综合",Deshe Bideshe
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
