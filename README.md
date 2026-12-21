@@ -15,6 +15,14 @@ on 2026-11-02 do NOT count as a second failure.
   lines, so a player that groups by name shows them as one channel.
 - `iptv-ffprobe-only.m3u` — 1073 entries: only ffprobe-verified IPv4 + IPv6.
   Use this if you only want lines that were proven playable here.
+- `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
+  China channels only, two sections in one file distinguished by channel-name
+  suffix: `·移动` (516 channels / 828 entries, China Mobile IPv6 first) and
+  `·电信` (486 channels / 770 entries, Mobile IPv6 excluded, domestic IPv4
+  first), up to 3 lines per channel per section, Suzhou local channels
+  (live.ahsz.tv official sources, unverified from the build host — test on
+  Suzhou networks) pinned first. Regenerated from `iptv.m3u` by
+  `build_suzhou.py` as part of daily maintenance.
 - `aptv/line1.m3u` … `aptv/line5.m3u` — Aptv aggregated-config splits.
   Aptv does NOT merge duplicate names inside a single config (it shows 1/1),
   so: import each line file as an ordinary config, then create one
@@ -27,6 +35,7 @@ on 2026-11-02 do NOT count as a second failure.
 ```
 https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/iptv.m3u
 https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/iptv-ffprobe-only.m3u
+https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/iptv-suzhou-mobile-telecom.m3u
 https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/aptv/line1.m3u
 https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/aptv/line2.m3u
 https://raw.githubusercontent.com/zyq1120/iptv-playlist/main/aptv/line3.m3u
@@ -55,7 +64,10 @@ tested on an IPv6 network.
 ## Maintenance
 
 Daily scheduled job: re-probes the list with ffprobe, re-orders
-verified-first, tries to replace dead channels from fresh upstream lists
-(CCSH, Guovin, best-fan, iptv-org, etc.), and pushes only if something
+verified-first, regenerates `iptv-suzhou-mobile-telecom.m3u` by running
+`python3 build_suzhou.py` after rebuilding `iptv.m3u` (and commits it
+together with the other playlist files), tries to replace dead channels
+from fresh upstream lists (CCSH, Guovin, best-fan, iptv-org, etc.), and
+pushes only if something
 changed. No broadcaster signature is regenerated from scratch; dead signed
 URLs are re-sourced from upstream lists that refresh them.
