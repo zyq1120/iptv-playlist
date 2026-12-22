@@ -1,23 +1,46 @@
 #!/usr/bin/env python3
 """Build Suzhou (Anhui) China Mobile / China Telecom optimized playlist.
 
-Base: iptv.m3u (daily-verified main list).
-- China groups only (foreign sources are slow/blocked on both ISPs).
-- One file, two sections distinguished by channel-name suffix so players
-  that merge same-name channels (Aptv) keep them apart:
-    * ·移动 : China Mobile IPv6 (2409:8087 chinamobile) first, then IPv4
-    * ·电信 : IPv4 domestic CDN/domain first, Mobile IPv6 excluded entirely
-- Up to 3 lines per channel per section.
-- Suzhou local channels (live.ahsz.tv official) pinned first in both
-  sections; NOT verified from the build host (empty reply, likely
-  local-network restricted) - test on Suzhou networks.
+Base: iptv.m3u (daily-verified main list), China groups only.
+One file, two sections distinguished by channel-name suffix so players
+that merge same-name channels (Aptv) keep them apart.
+
+Ranking is measured, not inferred (2026-12-22 rework):
+- ·移动 : ranked by real playback measured on the Suzhou China Mobile
+  broadband itself (NanoPi R5C router probe, 1331 lines): playable
+  lines first by segment download speed, then playlist-only lines,
+  then unmeasured new lines, measured-dead lines last.
+  Data: suzhou_measured.json (url -> probe result, keyed by URL so
+  daily rebuilds keep the ranking; new URLs are unmeasured).
+  Note: all 188 IPv6 lines measured unplayable even on Mobile, so
+  they naturally sink to the bottom.
+- ·电信 : no Telecom observation point available, so ranked by the
+  hosting network of each source, measured via DoH + ASN lookup
+  (host_isp_cache.json, 2026-12-22): Telecom-hosted first, then CDN,
+  Unicom, other domestic, overseas, Mobile-hosted last.
+  China Mobile IPv6 (2409:) lines are excluded entirely.
+
+Up to 3 lines per channel per section. Suzhou local channels
+(live.ahsz.tv official) pinned first in both sections; still not
+verified playable (empty reply from build host and not yet measured
+on the router) - test on Suzhou networks.
 """
-import re, collections, pathlib
+import re, json, collections, pathlib
 
 BASE = pathlib.Path(__file__).parent
 lines = (BASE / "iptv.m3u").read_text(encoding="utf-8", errors="ignore").splitlines()
 
-entries = []  # (name, group, extinf, url)
+measured = {}
+mpath = BASE / "suzhou_measured.json"
+if mpath.exists():
+    measured = json.loads(mpath.read_text(encoding="utf-8")).get("results", {})
+
+host_isp = {}
+hpath = BASE / "host_isp_cache.json"
+if hpath.exists():
+    host_isp = json.loads(hpath.read_text(encoding="utf-8"))
+
+entries = []
 for i, l in enumerate(lines):
     if l.startswith("#EXTINF") and i + 1 < len(lines):
         url = lines[i + 1].strip()
@@ -28,34 +51,47 @@ for i, l in enumerate(lines):
         group = m.group(1) if m else ""
         entries.append((name, group, l, url))
 
-# China groups only
 entries = [e for e in entries if e[1].startswith("中国")]
 
-DOMESTIC_HINTS = (".cn", "cztv", "kwimgs", "qingting", "ahtv", "ahsz",
-                  "hebtv", "jlntv", "hrbtv", "chinamobile", "migu", "cmvideo")
+def host_of(url):
+    m = re.match(r"https?://(\[[^\]]+\]|[^/:]+)", url)
+    return m.group(1).lower().strip("[]") if m else ""
 
-def is_mobile_v6(url):
-    return "2409:" in url or "chinamobile" in url
+def isp_class(url):
+    """Hosting-network class of a source, from measured ASN cache."""
+    host = host_of(url)
+    if ":" in host:  # IPv6 literal, by allocation block
+        if host.startswith("2409:"):
+            return "移动"
+        if host.startswith("240e:"):
+            return "电信"
+        if host.startswith("2408:"):
+            return "联通"
+        return "其他IPv6"
+    info = host_isp.get(host)
+    return info.get("isp", "未知") if info else "未知"
 
-def is_v6(url):
-    return "://[" in url
+# Telecom section: prefer sources hosted on Telecom's own network.
+TELECOM_RANK = {"电信": 0, "CDN": 1, "多线": 1, "联通": 2, "其他国内": 3,
+                "未知": 4, "海外": 5, "其他IPv6": 5, "移动": 6}
 
-def domestic(url):
-    host = re.match(r"https?://(\[[^\]]+\]|[^/:]+)", url)
-    host = host.group(1).lower() if host else ""
-    return any(h in host or h in url.lower() for h in DOMESTIC_HINTS)
+def key_mobile(url):
+    r = measured.get(url)
+    if r is None:
+        # unmeasured (new since last router probe): middle, by hosting
+        return (2, TELECOM_RANK.get(isp_class(url), 4), 0)
+    if r["seg"] in (200, 206) and r["bytes"] > 0:
+        return (0, -r["speed"], r["ptime"])      # playable, fastest first
+    if r["code"] == 200:
+        return (1, r["ptime"], 0)                # playlist opens, segment fails
+    return (3, 0, 0)                             # measured dead
 
-def score_mobile(url):
-    if is_mobile_v6(url): return 0
-    if not is_v6(url) and domestic(url): return 1
-    if not is_v6(url): return 2
-    return 3
-
-def score_telecom(url):
-    if is_mobile_v6(url): return 99  # excluded
-    if not is_v6(url) and domestic(url): return 0
-    if not is_v6(url): return 1
-    return 2
+def key_telecom(url):
+    if host_of(url).startswith("2409:"):
+        return None                              # Mobile IPv6 excluded
+    r = measured.get(url)
+    dead = 1 if (r and r["code"] != 200) else 0  # dead on Mobile likely dead anywhere
+    return (dead, TELECOM_RANK.get(isp_class(url), 4))
 
 by_channel = collections.OrderedDict()
 for name, group, extinf, url in entries:
@@ -63,9 +99,9 @@ for name, group, extinf, url in entries:
     if url not in [u for _, u in by_channel[name]["items"]]:
         by_channel[name]["items"].append((extinf, url))
 
-# Anhui channels first after Suzhou local, then original order
+order = {n: i for i, n in enumerate(by_channel)}
 names = sorted(by_channel.keys(),
-               key=lambda n: (0 if "安徽" in n else 1, list(by_channel).index(n)))
+               key=lambda n: (0 if "安徽" in n else 1, order[n]))
 
 SUZHOU_LOCAL = [
     ("宿州新闻综合", "http://live.ahsz.tv/video/s10001-szzh/index.m3u8"),
@@ -81,15 +117,15 @@ def rewrite(extinf, name, suffix, group):
 
 out = ['#EXTM3U x-tvg-url="https://iptv-org.github.io/epg.xml"']
 stats = {}
-for suffix, scorer, label in [("·移动", score_mobile, "mobile"),
-                              ("·电信", score_telecom, "telecom")]:
+for suffix, keyfn, label in [("·移动", key_mobile, "mobile"),
+                             ("·电信", key_telecom, "telecom")]:
     count = chans = 0
     for name, url in SUZHOU_LOCAL:
         out.append(f'#EXTINF:-1 tvg-id="{name}" group-title="宿州本地{suffix}",{name}{suffix}')
         out.append(url); count += 1; chans += 1
     for name in names:
-        items = [(s, e, u) for e, u in by_channel[name]["items"]
-                 if (s := scorer(u)) < 99]
+        items = [(keyfn(u), e, u) for e, u in by_channel[name]["items"]]
+        items = [x for x in items if x[0] is not None]
         items.sort(key=lambda x: x[0])
         items = items[:3]
         if not items:
