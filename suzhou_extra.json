@@ -1,0 +1,463 @@
+{
+ "CCTV4": [
+  {
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8",
+   "group": "中国-综合",
+   "speed": 740151
+  },
+  {
+   "url": "http://cdn5.163189.xyz/163189/cctv4",
+   "group": "中国-综合",
+   "speed": 293
+  }
+ ],
+ "中国教育2台": [
+  {
+   "url": "http://by4.nty.tv189.cn/live/tm-yszgjy2-4000k.m3u8",
+   "group": "中国-教育",
+   "speed": 190585
+  }
+ ],
+ "广东体育": [
+  {
+   "url": "https://2.fast.hidns.vip/163189/gdty",
+   "group": "中国-体育",
+   "speed": 800791
+  },
+  {
+   "url": "http://cdn5.163189.xyz/163189/gdty",
+   "group": "中国-体育",
+   "speed": 1034
+  }
+ ],
+ "广东民生": [
+  {
+   "url": "http://tv.8610000.cn:555/gdtv/gdtv.php?id=48",
+   "group": "中国-综合",
+   "speed": 1381486
+  },
+  {
+   "url": "http://mg.hmysapp.cn:177/gdtv.php?id=48",
+   "group": "中国-综合",
+   "speed": 1300542
+  }
+ ],
+ "河北农民": [
+  {
+   "url": "https://radio.pull.hebtv.com/live/hebnczx.m3u8",
+   "group": "中国-地方",
+   "speed": 260320
+  }
+ ],
+ "河北都市": [
+  {
+   "url": "http://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893427200&k=49867ab5d80a7564abaf8ee18868992f",
+   "group": "中国-生活",
+   "speed": 3881062
+  },
+  {
+   "url": "https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7",
+   "group": "中国-生活",
+   "speed": 1468309
+  },
+  {
+   "url": "http://radio.pull.hebtv.com/live/hebnczx.m3u8",
+   "group": "中国-生活",
+   "speed": 642902
+  }
+ ],
+ "海峡卫视": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/hxws2",
+   "group": "中国-综合",
+   "speed": 5715
+  }
+ ],
+ "淘电影": [
+  {
+   "url": "http://36.110.54.118:866/hls/21/index.m3u8",
+   "group": "中国-电影",
+   "speed": 3004171
+  },
+  {
+   "url": "http://111.196.133.116:20000/rtp/239.3.1.250:8001",
+   "group": "中国-电影",
+   "speed": 2071198
+  },
+  {
+   "url": "http://mingjd.cn:7077/rtp/239.3.1.250:8001",
+   "group": "中国-电影",
+   "speed": 1887117
+  }
+ ],
+ "湖南娱乐": [
+  {
+   "url": "https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNYLMPP360.m3u8",
+   "group": "中国-娱乐",
+   "speed": 1524383
+  }
+ ],
+ "父母爱情": [
+  {
+   "url": "https://live.metshop.top/yy/1354926650",
+   "group": "中国-剧集",
+   "speed": 7286002
+  }
+ ],
+ "电影_功夫片": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11352941",
+   "group": "中国-电影",
+   "speed": 1773844
+  }
+ ],
+ "电影_搞笑喜剧": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11342423",
+   "group": "中国-电影",
+   "speed": 1731834
+  }
+ ],
+ "电影_贺岁": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11601971",
+   "group": "中国-电影",
+   "speed": 1703092
+  }
+ ],
+ "陀枪师姐": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465857",
+   "group": "中国-电影",
+   "speed": 5114839
+  },
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=23860039",
+   "group": "中国-电影",
+   "speed": 1859671
+  }
+ ],
+ "陈情令": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465862",
+   "group": "中国-剧集",
+   "speed": 3199636
+  }
+ ],
+ "鹿鼎记": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=23865080",
+   "group": "中国-电影",
+   "speed": 433454
+  }
+ ],
+ "CCTV-2财经": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/cctv2",
+   "group": "中国-财经",
+   "speed": 282
+  }
+ ],
+ "北京新闻": [
+  {
+   "url": "http://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 3075953
+  },
+  {
+   "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 288906
+  },
+  {
+   "url": "https://brtv-radiolive.rbc.cn/alive/fm945.m3u8",
+   "group": "中国-新闻",
+   "speed": 36366
+  }
+ ],
+ "哈哈炫动": [
+  {
+   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8",
+   "group": "中国-地方",
+   "speed": 9592461
+  }
+ ],
+ "射雕英雄传": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=23824164",
+   "group": "中国-电影",
+   "speed": 1818641
+  }
+ ],
+ "广东新闻": [
+  {
+   "url": "http://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 2941321
+  },
+  {
+   "url": "https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 395643
+  }
+ ],
+ "海南文旅": [
+  {
+   "url": "http://hainan.lbds.us.ci/?id=6",
+   "group": "中国-地方",
+   "speed": 320972
+  }
+ ],
+ "海南自贸": [
+  {
+   "url": "http://hainan.lbds.us.ci/?id=1",
+   "group": "中国-地方",
+   "speed": 198622
+  }
+ ],
+ "湖南国际": [
+  {
+   "url": "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTQwODU0JnV1aWQ9MzY4MWU0YzAyNjg5NGE1NWEzYTkwNDRkNTc2ZGEyOTAmcz1lYzczY2ZjYzUwODIxZmNiNjA5MTVlMzIzNTAwYTA2YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8",
+   "group": "中国-综合",
+   "speed": 6595642
+  },
+  {
+   "url": "https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNGJMPP360.m3u8",
+   "group": "中国-综合",
+   "speed": 1535684
+  }
+ ],
+ "电影_成龙": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11342386",
+   "group": "中国-电影",
+   "speed": 6838889
+  }
+ ],
+ "魅力足球": [
+  {
+   "url": "http://8.138.7.223/tv/migu3.php?id=mlzq",
+   "group": "中国-体育",
+   "speed": 771931
+  },
+  {
+   "url": "http://8.138.7.223/tv/migu.php?id=mlzq",
+   "group": "中国-体育",
+   "speed": 473116
+  },
+  {
+   "url": "http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8",
+   "group": "中国-体育",
+   "speed": 206203
+  }
+ ],
+ "CHC动作电影": [
+  {
+   "url": "http://www.zyxrmt.cn:8009/hls/83/index.m3u8",
+   "group": "中国-电影",
+   "speed": 4720593
+  },
+  {
+   "url": "http://dassby.qqff.top:99/live/CHC动作电影/index.m3u8",
+   "group": "中国-电影",
+   "speed": 147971
+  }
+ ],
+ "Hunan TV": [
+  {
+   "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
+   "group": "中国-综合",
+   "speed": 5592539
+  }
+ ],
+ "TVB翡翠台": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/fct2",
+   "group": "中国-综合",
+   "speed": 1136
+  }
+ ],
+ "上海教育": [
+  {
+   "url": "http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7",
+   "group": "中国-教育",
+   "speed": 4048172
+  }
+ ],
+ "中国教育4台": [
+  {
+   "url": "http://by4.nty.tv189.cn/live/tm-yszgjy4-4000k.m3u8",
+   "group": "中国-教育",
+   "speed": 194608
+  }
+ ],
+ "吉林乡村": [
+  {
+   "url": "http://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
+   "group": "中国-农业",
+   "speed": 1288302
+  },
+  {
+   "url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
+   "group": "中国-农业",
+   "speed": 368214
+  }
+ ],
+ "吉林卫视": [
+  {
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8",
+   "group": "中国-综合",
+   "speed": 168857
+  }
+ ],
+ "大时代": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=23865161",
+   "group": "中国-电影",
+   "speed": 548999
+  }
+ ],
+ "寻秦记": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465848",
+   "group": "中国-电影",
+   "speed": 1262741
+  }
+ ],
+ "封神榜": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465849",
+   "group": "中国-电影",
+   "speed": 3917128
+  }
+ ],
+ "广东珠江": [
+  {
+   "url": "https://2.fast.hidns.vip/163189/gdzj",
+   "group": "中国-综合",
+   "speed": 493526
+  }
+ ],
+ "欢笑剧场": [
+  {
+   "url": "http://8.138.7.223/tv/migu3.php?id=hxjc",
+   "group": "中国-戏曲",
+   "speed": 103342
+  }
+ ],
+ "海南新闻": [
+  {
+   "url": "http://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 3203479
+  },
+  {
+   "url": "https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8",
+   "group": "中国-新闻",
+   "speed": 325209
+  }
+ ],
+ "电影_梁家辉": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11342429",
+   "group": "中国-电影",
+   "speed": 1821100
+  }
+ ],
+ "神雕侠侣": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=23865171",
+   "group": "中国-电影",
+   "speed": 6100379
+  },
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11352964",
+   "group": "中国-电影",
+   "speed": 2202195
+  }
+ ],
+ "笑傲江湖": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=26355790",
+   "group": "中国-综合",
+   "speed": 332492
+  }
+ ],
+ "纬来电影台": [
+  {
+   "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
+   "group": "中国-电影",
+   "speed": 6471013
+  }
+ ],
+ "CCTV-1综合": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/cctv1",
+   "group": "中国-综合",
+   "speed": 120
+  }
+ ],
+ "CCTV12": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/cctv12",
+   "group": "中国-生活",
+   "speed": 292
+  }
+ ],
+ "CCTV4K": [
+  {
+   "url": "http://cdn5.163189.xyz/163189/cctv16",
+   "group": "中国-综合",
+   "speed": 298
+  }
+ ],
+ "Dongguan Comprehensive News Channel": [
+  {
+   "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+   "group": "中国-新闻",
+   "speed": 1976782
+  }
+ ],
+ "云南卫视": [
+  {
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8",
+   "group": "中国-综合",
+   "speed": 157788
+  }
+ ],
+ "农林卫视": [
+  {
+   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NONGLIN/G_NONGLIN.m3u8",
+   "group": "中国-综合",
+   "speed": 549486
+  }
+ ],
+ "康熙王朝": [
+  {
+   "url": "http://tv.zimtv.cn/tv/player/api/huya.php?id=11352940",
+   "group": "中国-剧集",
+   "speed": 453095
+  }
+ ],
+ "游戏风云": [
+  {
+   "url": "http://dassby.qqff.top:99/live/游戏风云/index.m3u8",
+   "group": "中国-地方",
+   "speed": 182889
+  }
+ ],
+ "湖州公共": [
+  {
+   "url": "https://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
+   "group": "中国-综合",
+   "speed": 538862
+  }
+ ],
+ "都市剧场": [
+  {
+   "url": "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8",
+   "group": "中国-戏曲",
+   "speed": 298713
+  }
+ ]
+}

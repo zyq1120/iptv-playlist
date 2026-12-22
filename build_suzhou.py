@@ -6,14 +6,15 @@ One file, two sections distinguished by channel-name suffix so players
 that merge same-name channels (Aptv) keep them apart.
 
 Ranking is measured, not inferred (2026-12-22 rework):
-- ·移动 : ranked by real playback measured on the Suzhou China Mobile
-  broadband itself (NanoPi R5C router probe, 1331 lines): playable
-  lines first by segment download speed, then playlist-only lines,
-  then unmeasured new lines, measured-dead lines last.
-  Data: suzhou_measured.json (url -> probe result, keyed by URL so
-  daily rebuilds keep the ranking; new URLs are unmeasured).
-  Note: all 188 IPv6 lines measured unplayable even on Mobile, so
-  they naturally sink to the bottom.
+- ·移动 : ONLY lines measured playable on the Suzhou China Mobile
+  broadband itself (NanoPi R5C router probe; segment fetched with
+  >=10KB of real media), fastest first, max 3 per channel. Channels
+  with no playable line are removed from this section entirely
+  (2026-12-22 cleanup: of 256 such channels, 53 were recovered with
+  replacement sources from upstream lists re-probed on the router,
+  kept in suzhou_extra.json; the other 203 stay out until a playable
+  source is measured). Data: suzhou_measured.json (url -> probe
+  result). Unmeasured new lines do NOT enter this section.
 - ·电信 : no Telecom observation point available, so ranked by the
   hosting network of each source, measured via DoH + ASN lookup
   (host_isp_cache.json, 2026-12-22): Telecom-hosted first, then CDN,
@@ -76,15 +77,13 @@ TELECOM_RANK = {"电信": 0, "CDN": 1, "多线": 1, "联通": 2, "其他国内":
                 "未知": 4, "海外": 5, "其他IPv6": 5, "移动": 6}
 
 def key_mobile(url):
+    """Mobile section: measured-playable only, fastest first."""
     r = measured.get(url)
     if r is None:
-        # unmeasured (new since last router probe): middle, by hosting
-        return (2, TELECOM_RANK.get(isp_class(url), 4), 0)
-    if r["seg"] in (200, 206) and r["bytes"] > 0:
-        return (0, -r["speed"], r["ptime"])      # playable, fastest first
-    if r["code"] == 200:
-        return (1, r["ptime"], 0)                # playlist opens, segment fails
-    return (3, 0, 0)                             # measured dead
+        return None                              # unmeasured: excluded
+    if r["seg"] in (200, 206) and r["bytes"] >= 10000:
+        return (-r["speed"], r["ptime"])
+    return None                                  # measured unplayable: excluded
 
 def key_telecom(url):
     if host_of(url).startswith("2409:"):
@@ -98,6 +97,24 @@ for name, group, extinf, url in entries:
     by_channel.setdefault(name, {"group": group, "items": []})
     if url not in [u for _, u in by_channel[name]["items"]]:
         by_channel[name]["items"].append((extinf, url))
+
+# Replacement lines recovered for channels with no playable source in
+# the main list (router-probed 2026-12-22). Mobile section only.
+extra = {}
+epath = BASE / "suzhou_extra.json"
+if epath.exists():
+    extra = json.loads(epath.read_text(encoding="utf-8"))
+for name, items in extra.items():
+    by_channel.setdefault(name, {"group": items[0]["group"], "items": []})
+    have = {u for _, u in by_channel[name]["items"]}
+    for it in items:
+        if it["url"] not in have:
+            extinf = f'#EXTINF:-1 group-title="{it["group"]}",{name}'
+            by_channel[name]["items"].append((extinf, it["url"], True))
+# normalize main-list items to 3-tuples (extinf, url, is_extra)
+for ch in by_channel.values():
+    ch["items"] = [(e, u, x[2] if len(x) > 2 else False)
+                   for x in ch["items"] for e, u in [(x[0], x[1])]]
 
 order = {n: i for i, n in enumerate(by_channel)}
 names = sorted(by_channel.keys(),
@@ -124,7 +141,8 @@ for suffix, keyfn, label in [("·移动", key_mobile, "mobile"),
         out.append(f'#EXTINF:-1 tvg-id="{name}" group-title="宿州本地{suffix}",{name}{suffix}')
         out.append(url); count += 1; chans += 1
     for name in names:
-        items = [(keyfn(u), e, u) for e, u in by_channel[name]["items"]]
+        items = [(keyfn(u), e, u) for e, u, is_extra in by_channel[name]["items"]
+                 if label == "mobile" or not is_extra]
         items = [x for x in items if x[0] is not None]
         items.sort(key=lambda x: x[0])
         items = items[:3]
