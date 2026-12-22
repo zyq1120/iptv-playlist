@@ -2,23 +2,24 @@
 
 Verified IPTV playlist, built 2026-10-31 from public sources and re-checked
 with ffprobe (actually reading the video stream, not just the playlist).
-Daily maintenance 2026-11-02 (evening rerun): all IPv4 lines re-probed
-(15-way concurrency, 20s timeout, codec_name = playable; dead lines
-individually rechecked). Same-day rerun: first failures recorded earlier
-on 2026-11-02 do NOT count as a second failure.
+Daily maintenance re-probes all IPv4 lines (20s timeout, codec_name =
+playable; dead lines individually rechecked). Expansion 2026-12-22 added
+144 new channels and backup lines for 91 existing channels (319 lines,
+ffprobe-verified with video, from CCSH/Guovin/zbds/Collect-IPTV/iptv-org/
+Free-TV/suxuang upstream lists).
 
-- `iptv.m3u` — full list, 1642 entries, 933 channels. Per channel, lines are
+- `iptv.m3u` — full list, 1863 entries, 1109 channels. Per channel, lines are
   ordered: ffprobe-verified streams first (highest resolution first), then
   playlist-only streams, then IPv6, then first-failure lines kept at the end
   (channels whose IPv4 all failed are kept, not removed, until a second
   consecutive all-fail maintenance). Same channel name is used for all its
   lines, so a player that groups by name shows them as one channel.
-- `iptv-ffprobe-only.m3u` — 1073 entries: only ffprobe-verified IPv4 + IPv6.
+- `iptv-ffprobe-only.m3u` — 1718 entries: only ffprobe-verified IPv4 + IPv6.
   Use this if you only want lines that were proven playable here.
 - `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
   China channels only, two sections in one file distinguished by channel-name
-  suffix: `·移动` (516 channels / 828 entries, China Mobile IPv6 first) and
-  `·电信` (486 channels / 770 entries, Mobile IPv6 excluded, domestic IPv4
+  suffix: `·移动` (603 channels / 1077 entries, China Mobile IPv6 first) and
+  `·电信` (577 channels / 1017 entries, Mobile IPv6 excluded, domestic IPv4
   first), up to 3 lines per channel per section, Suzhou local channels
   (live.ahsz.tv official sources, unverified from the build host — test on
   Suzhou networks) pinned first. Regenerated from `iptv.m3u` by
