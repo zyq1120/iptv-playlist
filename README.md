@@ -8,23 +8,23 @@ playable; dead lines individually rechecked). Expansion 2026-12-22 added
 ffprobe-verified with video, from CCSH/Guovin/zbds/Collect-IPTV/iptv-org/
 Free-TV/suxuang upstream lists).
 
-- `iptv.m3u` — full list, 1838 entries, 1101 channels. Per channel, lines are
+- `iptv.m3u` — full list, 1816 entries, 1101 channels. Per channel, lines are
   ordered: ffprobe-verified streams first (highest resolution first), then
   playlist-only streams, then IPv6, then first-failure lines kept at the end
   (channels whose IPv4 all failed are kept, not removed, until a second
   consecutive all-fail maintenance). Same channel name is used for all its
   lines, so a player that groups by name shows them as one channel.
-- `iptv-ffprobe-only.m3u` — 1741 entries: only ffprobe-verified IPv4 + IPv6.
+- `iptv-ffprobe-only.m3u` — 1676 entries: only ffprobe-verified IPv4 + IPv6.
   Use this if you only want lines that were proven playable here.
 - `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
   China channels only, two sections in one file distinguished by channel-name
   suffix, ranked by measurement, not address-type inference (2026-12-22
-  rework): `·移动` (390 channels / 608 entries) keeps only lines measured
+  rework): `·移动` (380 channels / 595 entries) keeps only lines measured
   playable on the Suzhou China Mobile broadband itself (router probe,
   2026-12-22; segment fetched with >=10KB of real media), fastest first —
   unmeasured or measured-unplayable lines (including all IPv6, which
   measured dead there) do not enter this section; `·电信` (571 channels /
-  996 entries) is ranked by each source's hosting network from measured
+  975 entries) is ranked by each source's hosting network from measured
   DoH + ASN lookup (Telecom-hosted first, then CDN, Unicom, other domestic,
   overseas, Mobile-hosted last), with China Mobile IPv6 (2409:) excluded.
   Up to 3 lines per channel per section, Suzhou local channels
