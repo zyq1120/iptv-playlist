@@ -8,20 +8,27 @@ playable; dead lines individually rechecked). Expansion 2026-12-22 added
 ffprobe-verified with video, from CCSH/Guovin/zbds/Collect-IPTV/iptv-org/
 Free-TV/suxuang upstream lists).
 
-- `iptv.m3u` — full list, 1863 entries, 1109 channels. Per channel, lines are
+- `iptv.m3u` — full list, 1838 entries, 1101 channels. Per channel, lines are
   ordered: ffprobe-verified streams first (highest resolution first), then
   playlist-only streams, then IPv6, then first-failure lines kept at the end
   (channels whose IPv4 all failed are kept, not removed, until a second
   consecutive all-fail maintenance). Same channel name is used for all its
   lines, so a player that groups by name shows them as one channel.
-- `iptv-ffprobe-only.m3u` — 1718 entries: only ffprobe-verified IPv4 + IPv6.
+- `iptv-ffprobe-only.m3u` — 1741 entries: only ffprobe-verified IPv4 + IPv6.
   Use this if you only want lines that were proven playable here.
 - `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
   China channels only, two sections in one file distinguished by channel-name
-  suffix: `·移动` (603 channels / 1077 entries, China Mobile IPv6 first) and
-  `·电信` (577 channels / 1017 entries, Mobile IPv6 excluded, domestic IPv4
-  first), up to 3 lines per channel per section, Suzhou local channels
-  (live.ahsz.tv official sources, unverified from the build host — test on
+  suffix, ranked by measurement, not address-type inference (2026-12-22
+  rework): `·移动` (390 channels / 608 entries) keeps only lines measured
+  playable on the Suzhou China Mobile broadband itself (router probe,
+  2026-12-22; segment fetched with >=10KB of real media), fastest first —
+  unmeasured or measured-unplayable lines (including all IPv6, which
+  measured dead there) do not enter this section; `·电信` (571 channels /
+  996 entries) is ranked by each source's hosting network from measured
+  DoH + ASN lookup (Telecom-hosted first, then CDN, Unicom, other domestic,
+  overseas, Mobile-hosted last), with China Mobile IPv6 (2409:) excluded.
+  Up to 3 lines per channel per section, Suzhou local channels
+  (live.ahsz.tv official sources, not yet verified playable — test on
   Suzhou networks) pinned first. Regenerated from `iptv.m3u` by
   `build_suzhou.py` as part of daily maintenance.
 - `aptv/line1.m3u` … `aptv/line5.m3u` — Aptv aggregated-config splits.
