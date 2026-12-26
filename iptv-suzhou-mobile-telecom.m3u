@@ -109,8 +109,6 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="中国-综合·移动",兵团卫视·移动
 http://113.26.202.52:85/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/兵团卫视.png" group-title="中国-综合·移动",兵团卫视·移动
-http://218.13.170.98:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="中国-综合·移动",兵团卫视·移动
 http://183.11.239.36:808/hls/7/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://tb.zbds.top/logo/内蒙古卫视.png" group-title="中国-综合·移动",内蒙古卫视·移动
@@ -579,8 +577,6 @@ http://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 #EXTINF:-1 tvg-id="荆门新闻综合" tvg-logo="https://tb.zbds.top/logo/荆门新闻综合.png" group-title="中国-新闻·移动",荆门新闻综合·移动
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-#EXTINF:-1 tvg-id="荆门新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/荆门新闻综合.png" group-title="中国-新闻·移动",荆门新闻综合·移动
-https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
 #EXTINF:-1 tvg-id="营山电视台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/营山电视台.png" group-title="中国-地方·移动",营山电视台·移动
 http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 #EXTINF:-1 tvg-id="萧山生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/萧山生活.png" group-title="中国-生活·移动",萧山生活·移动
@@ -641,8 +637,6 @@ http://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%95%BF%E7%99%BD%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="中国-纪录·移动",长白山电视台·移动
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8
-#EXTINF:-1 tvg-id="长白朝语" tvg-logo="https://tb.zbds.top/logo/长白朝语.png" group-title="中国-地方·移动",长白朝语·移动
-http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9B%85%E5%AE%89%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国-新闻·移动",雅安新闻综合·移动
 http://play.yunxya.com/channellive/xinwen.m3u8
 #EXTINF:-1 tvg-id="青川综合" tvg-logo="https://tb.zbds.top/logo/青川综合.png" group-title="中国-地方·移动",青川综合·移动
@@ -795,8 +789,6 @@ http://111.196.133.116:20000/rtp/239.3.1.250:8001
 http://mingjd.cn:7077/rtp/239.3.1.250:8001
 #EXTINF:-1 group-title="中国-电影·移动",电影_成龙·移动
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11342386
-#EXTINF:-1 tvg-id="" group-title="中国-电影·移动",电影_高能反转·移动
-http://tv.zimtv.cn/tv/player/api/huya.php?id=11352887
 #EXTINF:-1 group-title="中国-电影·移动",纬来电影台·移动
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·移动",美亚电影·移动
@@ -1209,8 +1201,8 @@ http://112.27.5.218:9901/tsfile/live/1006_1.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 #EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png" group-title="中国-综合·电信",CCTV-1综合·电信
 http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png" group-title="中国-综合·电信",CCTV-1综合·电信
-http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="中国-综合·电信",CCTV-1综合·电信
+http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="中国-财经·电信",CCTV-2财经·电信
 http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="中国-财经·电信",CCTV-2财经·电信
@@ -1219,20 +1211,20 @@ http://74.91.26.218:82/live/cctv2hd.m3u8
 http://173.208.234.146/live/cctv2.m3u8
 #EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png" group-title="中国-娱乐·电信",CCTV-3综艺·电信
 http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png" group-title="中国-娱乐·电信",CCTV-3综艺·电信
-http://112.46.85.60:8009/hls/3/index.m3u8
 #EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="中国-娱乐·电信",CCTV-3综艺·电信
 http://120.198.95.220:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png" group-title="中国-娱乐·电信",CCTV-3综艺·电信
+http://112.46.85.60:8009/hls/3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="中国-综合·电信",CCTV-4中文国际·电信
 http://183.11.239.36:808/hls/22/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="中国-综合·电信",CCTV-4中文国际·电信
 http://183.11.239.36:808/hls/77/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="中国-综合·电信",CCTV-4中文国际·电信
 http://173.208.212.130:8181/1080p/cctv4.m3u8
-#EXTINF:-1 tvg-id="27" tvg-logo="https://tb.zbds.top/logo/CCTV5.png" group-title="中国-体育·电信",CCTV-5体育·电信
-http://gmxw.7766.org:808/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="27" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="中国-体育·电信",CCTV-5体育·电信
 http://183.11.239.36:808/hls/93/index.m3u8
+#EXTINF:-1 tvg-id="27" tvg-logo="https://tb.zbds.top/logo/CCTV5.png" group-title="中国-体育·电信",CCTV-5体育·电信
+http://gmxw.7766.org:808/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="27" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="中国-体育·电信",CCTV-5体育·电信
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5+.png" group-title="中国-体育·电信",CCTV-5+体育赛事·电信
@@ -1344,9 +1336,9 @@ http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="中国-纪录·电信",CCTV-World Geography SD·电信
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="中国-综合·电信",三沙卫视·电信
-http://198.204.228.26/live/ssws.m3u8
-#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="中国-综合·电信",三沙卫视·电信
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
+#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="中国-综合·电信",三沙卫视·电信
+http://198.204.228.26/live/ssws.m3u8
 #EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="中国-综合·电信",三沙卫视·电信
 http://107.150.60.122/live/ssws.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="中国-综合·电信",东南卫视·电信
@@ -1371,8 +1363,6 @@ http://107.150.60.122/live/ynwshd.m3u8
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 tvg-id="人间卫视" tvg-logo="https://tb.zbds.top/logo/人间卫视.png" group-title="中国-综合·电信",人间卫视·电信
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/兵团卫视.png" group-title="中国-综合·电信",兵团卫视·电信
-http://218.13.170.98:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="中国-综合·电信",兵团卫视·电信
 http://113.26.202.52:85/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团卫视.png" group-title="中国-综合·电信",兵团卫视·电信
@@ -1392,9 +1382,9 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="中国-综合·电信",厦门卫视·电信
 http://183.11.239.36:808/hls/17/index.m3u8
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="中国-综合·电信",厦门卫视·电信
-http://107.150.60.122/live/xmws.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="中国-综合·电信",厦门卫视·电信
 http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/厦门卫视.png" group-title="中国-综合·电信",厦门卫视·电信
+http://107.150.60.122/live/xmws.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="中国-综合·电信",吉林卫视·电信
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png" group-title="中国-综合·电信",吉林卫视·电信
@@ -1641,8 +1631,6 @@ http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-id="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="中国-纪录·电信",之江纪录·电信
 https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/乐游.png" group-title="中国-地方·电信",乐游·电信
-http://t.061899.xyz/tl/tl.php?id=ly
 #EXTINF:-1 tvg-id="九台" tvg-logo="https://tb.zbds.top/logo/九台.png" group-title="中国-纪录·电信",九台·电信
 http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="云和新闻综合" tvg-logo="https://tb.zbds.top/logo/云和新闻综合.png" group-title="中国-新闻·电信",云和新闻综合·电信
@@ -2003,8 +1991,6 @@ https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 http://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 #EXTINF:-1 tvg-id="荆门新闻综合" tvg-logo="https://tb.zbds.top/logo/荆门新闻综合.png" group-title="中国-新闻·电信",荆门新闻综合·电信
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-#EXTINF:-1 tvg-id="荆门新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/荆门新闻综合.png" group-title="中国-新闻·电信",荆门新闻综合·电信
-https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
 #EXTINF:-1 tvg-id="营山电视台" tvg-logo="https://tb.zbds.top/logo/营山电视台.png" group-title="中国-地方·电信",营山电视台·电信
 http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 #EXTINF:-1 tvg-id="营山电视台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/营山电视台.png" group-title="中国-地方·电信",营山电视台·电信
@@ -2093,8 +2079,6 @@ http://ls.qingting.fm/live/4877.m3u8
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%95%BF%E7%99%BD%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="中国-纪录·电信",长白山电视台·电信
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8
-#EXTINF:-1 tvg-id="长白朝语" tvg-logo="https://tb.zbds.top/logo/长白朝语.png" group-title="中国-地方·电信",长白朝语·电信
-http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 #EXTINF:-1 tvg-id="陕西公共" tvg-logo="https://tb.zbds.top/logo/陕西公共.png" group-title="中国-地方·电信",陕西公共·电信
 http://ls.qingting.fm/live/1222.m3u8
 #EXTINF:-1 tvg-id="雅安新闻综合" tvg-logo="https://tb.zbds.top/logo/雅安新闻综合.png" group-title="中国-新闻·电信",雅安新闻综合·电信
@@ -2267,8 +2251,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv1
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-少儿·电信",优漫卡通·电信
 http://192.151.150.154/live/ymkt.m3u8
-#EXTINF:-1 tvg-id="优漫卡通" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/优漫卡通.png" group-title="中国-少儿·电信",优漫卡通·电信
-http://t.061899.xyz/tl/tl.php?id=ymkt
 #EXTINF:-1 tvg-id="" group-title="中国-少儿·电信",优漫卡通·电信
 http://204.12.221.218:8181/3m1080p/ymkt.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" group-title="中国-少儿·电信",内蒙少儿·电信
@@ -2287,8 +2269,6 @@ http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f
 http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="" group-title="中国-体育·电信",劲爆体育·电信
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
-#EXTINF:-1 tvg-id="劲爆体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/劲爆体育.png" group-title="中国-体育·电信",劲爆体育·电信
-http://t.061899.xyz/tl/tl.php?id=jbty
 #EXTINF:-1 tvg-id="" group-title="中国-体育·电信",北京体育休闲·电信
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
 #EXTINF:-1 tvg-id="" group-title="中国-体育·电信",天津体育·电信
@@ -2312,11 +2292,11 @@ https://vd2.bdstatic.com/mda-ni103pry5e4aqk39/sc/cae_h264/1662084584421447983/md
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",刘德华·电信
 http://173.208.234.146/live/vlldh.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",周星驰·电信
-http://173.208.234.146/live/vlzxc.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",周星驰·电信
 http://107.150.60.122/live/lbzxc.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%91%A8%E6%98%9F%E9%A9%B0.png" group-title="中国-电影·电信",周星驰·电信
 http://173.208.212.130:8181/720p/lbzxc.m3u8
+#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",周星驰·电信
+http://173.208.234.146/live/vlzxc.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",喜剧影院·电信
 http://173.208.234.146/live/vlxjyy.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",喜剧影院·电信
@@ -2330,9 +2310,9 @@ http://live.ottiptv.cc/huya/20432237
 #EXTINF:-1 tvg-id="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="中国-电影·电信",封神榜·电信
 https://live.metshop.top/huya/29465849
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",成龙·电信
-http://173.208.234.146/live/vlcl.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",成龙·电信
 http://107.150.60.122/live/lbcl.m3u8
+#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",成龙·电信
+http://173.208.234.146/live/vlcl.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",成龙·电信
 http://74.91.26.218:82/live/vlcl.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",林正英·电信
@@ -2353,12 +2333,6 @@ http://114.254.36.150:8888/rtp/239.3.1.250:8001
 http://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",电影_成龙·电信
 http://192.151.150.154/live/lbcl.m3u8
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E6%88%90%E9%BE%99.png" group-title="中国-电影·电信",电影_成龙·电信
-https://lbds.us.ci/11342386
-#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",电影_赛车·电信
-http://tv.zimtv.cn/tv/player/api/huya.php?id=11279247
-#EXTINF:-1 tvg-id="" group-title="中国-电影·电信",电影_高能反转·电信
-http://tv.zimtv.cn/tv/player/api/huya.php?id=11352887
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",纬来电影台·电信
 http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-id="" group-title="中国-电影·电信",美亚电影·电信
@@ -2431,8 +2405,6 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",万荣综合·电信
 http://60.222.246.220:19433/hls1.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-综合·电信",万载综合·电信
-http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",东丰综合·电信
 http://stream5.jlntv.cn/df/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",东丰综合·电信
@@ -2470,9 +2442,9 @@ https://epg.pw/stream/0b732899375b36eab58d7a77b4943066b480d947237f75d07721b3a87f
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",卫生健康·电信
 http://192.151.150.154/live/wsjk.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",卫生健康·电信
-http://107.150.60.122/live/wsjk.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-综合·电信",卫生健康·电信
 http://173.208.212.130:8181/720p/wsjk.m3u8
+#EXTINF:-1 tvg-id="" group-title="中国-综合·电信",卫生健康·电信
+http://107.150.60.122/live/wsjk.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",双辽综合·电信
 http://stream5.jlntv.cn/sl/sd/live.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",双辽综合·电信
@@ -2530,11 +2502,11 @@ http://173.208.234.146/live/gdgg.m3u8
 #EXTINF:-1 tvg-id="广东民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东民生.png" group-title="中国-综合·电信",广东民生·电信
 http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广东珠江·电信
-http://173.208.234.146/live/gdzj.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广东珠江·电信
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广东珠江·电信
 http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广东珠江·电信
+http://107.150.60.122/live/gdzj.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广州影视·电信
 http://xhyx.gz.cn:1698/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",广西国际·电信
@@ -2669,8 +2641,6 @@ http://stream9.jlntv.cn:80/aac_huadiangb/playlist.m3u8
 http://stream10.jlntv.cn/huadian/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",水浒传·电信
 http://173.208.234.146/live/vlshz.m3u8
-#EXTINF:-1 tvg-id="水浒传" tvg-logo="https://www.xn--rgv465a.top/tvlogo/水浒传.png" group-title="中国-综合·电信",水浒传·电信
-https://live.ottiptv.cc/yy/1353873252
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" group-title="中国-综合·电信",江西都市·电信
 http://115.150.63.77:85/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="" group-title="中国-综合·电信",江西都市·电信
@@ -2953,10 +2923,8 @@ http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="猫和老鼠" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="中国-少儿·电信",猫和老鼠·电信
 https://live.metshop.top/huya/11352879
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A5%9E%E9%9B%95%E4%BE%A0%E4%BE%A3.png" group-title="中国-电影·电信",神雕侠侣·电信
-http://live.ottiptv.cc/yy/1351762426
 #EXTINF:-1 tvg-id="神雕侠侣" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="中国-电影·电信",神雕侠侣·电信
-http://live.metshop.top/yy/1351762426
+https://live.metshop.top/huya/11352964
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="中国-少儿·电信",福建少儿·电信
 http://112.109.206.234:9999/rtp/239.255.40.156:8208
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="中国-少儿·电信",福建少儿·电信
@@ -2964,7 +2932,7 @@ http://107.150.60.122/live/fjse.m3u8
 #EXTINF:-1 tvg-id="萧山新闻综合" tvg-logo="https://livecdn.zbds.org/logo/萧山新闻综合.png" group-title="中国-新闻·电信",萧山新闻综合·电信
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="中国-体育·电信",魅力足球·电信
-http://117.8.140.103:8834/rtp/225.1.1.137:5002
+http://117.8.143.247:8834/rtp/225.1.1.137:5002
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="中国-少儿·电信",黑龙江少儿·电信
 http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="中国-纪录·电信",CGTN纪录·电信
@@ -3011,8 +2979,6 @@ http://play.kankanlive.com/live/1656487214793905.m3u8
 http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天1.png" group-title="中国-剧集·电信",少年包青天第一部·电信
 https://live.metshop.top/huya/11352958
-#EXTINF:-1 tvg-logo="https://live.fanmingming.cn/tv/少年包青天第一部.png" group-title="中国-剧集·电信",少年包青天第一部·电信
-https://live.metshop.top/yy/1356043677
 #EXTINF:-1 tvg-id="广东体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东体育.png" group-title="中国-体育·电信",广东体育·电信
 http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E5%BE%B7%E7%94%9F%E6%B4%BB.png" group-title="中国-生活·电信",广德生活·电信
@@ -3067,8 +3033,6 @@ http://live.metshop.top/huya/21059578?cdn=alicdn
 https://lbds.us.ci/21059578
 #EXTINF:-1 tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_刘德华.png" group-title="中国-电影·电信",电影_刘德华·电信
 http://live.metshop.top/huya/11342424?cdn=alicdn
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E5%88%98%E5%BE%B7%E5%8D%8E.png" group-title="中国-电影·电信",电影_刘德华·电信
-https://lbds.us.ci/11342424
 #EXTINF:-1 tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_功夫片.png" group-title="中国-电影·电信",电影_功夫片·电信
 http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E5%8A%9F%E5%A4%AB%E7%89%87.png" group-title="中国-电影·电信",电影_功夫片·电信
