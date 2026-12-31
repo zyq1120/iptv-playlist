@@ -62,7 +62,7 @@ http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="中国-纪录",CCTV-World Geography SD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="中国-综合",三沙卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
+http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="中国-综合",东南卫视
 http://39.165.39.49:85/tsfile/live/1149_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东方卫视.png" group-title="中国-综合",东方卫视
@@ -128,9 +128,9 @@ http://183.11.239.36:808/hls/119/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="中国-综合",西藏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="中国-综合",贵州卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
-#EXTINF:-1 tvg-id="23" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/辽宁卫视.png" group-title="中国-综合",辽宁卫视
-http://120.198.95.220:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&down=1
+http://204.12.221.218:8181/3m1080p/gzws.m3u8
+#EXTINF:-1 tvg-id="23" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁卫视.png" group-title="中国-综合",辽宁卫视
+http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆卫视.png" group-title="中国-综合",重庆卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
 #EXTINF:-1 tvg-id="" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/陕西卫视.png" group-title="中国-综合",陕西卫视
@@ -970,7 +970,7 @@ http://live.ottiptv.cc/huya/30080146
 #EXTINF:-1 tvg-id="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="中国-电影",封神榜
 https://live.metshop.top/huya/29465849
 #EXTINF:-1 tvg-id="" group-title="中国-电影",成龙
-http://74.91.26.218:82/live/vlcl.m3u8
+http://107.150.60.122/live/lbcl.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影",林正英
 http://173.208.234.146/live/vllzy.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-电影",洪金宝
@@ -1034,7 +1034,7 @@ http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",CCTV4
 http://173.208.234.146/live/cctv4.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="中国-综合",CCTV4K
-http://104.152.209.49:8181/720p/cctv4k.m3u8
+http://106.59.3.189:55555/rtp/239.200.200.202:8784
 #EXTINF:-1 tvg-id="" group-title="中国-综合",Hunan TV
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",YMG未来
@@ -1057,8 +1057,8 @@ https://epg.pw/stream/adb797f4658363759c5a408dfec1e091e7cfe712fe04afaa3b8d7670ef
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",内蒙文体
 http://61.138.99.166:10080/hls/33/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="中国-综合",农林卫视
-http://sagrad.org:8181/3m1080p/snnl.m3u8
+#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国-综合",农林卫视
+http://107.150.60.122/live/snnl.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",半岛电视台
 https://epg.pw/stream/0b732899375b36eab58d7a77b4943066b480d947237f75d07721b3a87fbd4065.m3u8
 #EXTINF:-1  tvg-name="南京教科" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京教科.png"  group-title="江苏频道",南京教科
@@ -1264,7 +1264,7 @@ http://192.151.150.154/live/hngj.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",湖南都市
 http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="中国-综合",湖南金鹰纪实
-http://111.196.133.116:20000/rtp/239.3.1.58:8156
+http://114.254.36.150:8888/rtp/239.3.1.58:8156
 #EXTINF:-1 tvg-id="" group-title="中国-综合",湖州公共
 http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
 #EXTINF:-1 tvg-id="" group-title="中国-综合",环球电视
@@ -1282,7 +1282,7 @@ http://204.12.221.218:8181/3m1080p/lgs.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",辽宁公共
 http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",辽宁影视
-http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnys
 #EXTINF:-1 tvg-id="" group-title="中国-综合",辽宁影视剧
 http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-综合",辽宁青少
@@ -1346,7 +1346,7 @@ http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="CCTV-8" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="中国-文化",CCTV8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 #EXTINF:-1 tvg-id="" group-title="中国-文化",上虞文化
-http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="" group-title="中国-文化",上虞文化影院
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-文化",央视文化精品
@@ -1367,8 +1367,8 @@ http://74.91.26.218:82/live/vlaqgy.m3u8
 http://173.208.234.146/live/lbfumuaiqing.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-剧集",福建电视剧
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjds
-#EXTINF:-1 tvg-id="西游记" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西游记.png" group-title="中国-剧集",西游记
-http://live.ottiptv.cc/huya/20985836
+#EXTINF:-1 tvg-id="" group-title="中国-剧集",西游记
+http://173.208.234.146/live/vlxyj.m3u8
 #EXTINF:-1 tvg-id="" group-title="中国-剧集",雍正王朝
 http://173.208.234.146/live/lbyongzhengwc.m3u8
 #EXTINF:-1 tvg-id="" group-title="韩国-新闻",Gugbang TV
@@ -2028,7 +2028,7 @@ http://live.metshop.top/huya/21059587?cdn=alicdn
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png" group-title="中国-体育",睛彩竞技
 http://111.196.133.116:20000/rtp/239.3.1.125:8001
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="中国-体育",睛彩篮球
-http://111.196.133.116:20000/rtp/239.3.1.126:8001
+http://114.254.36.150:8888/rtp/239.3.1.126:8001
 #EXTINF:-1 tvg-id="笑傲江湖" tvg-logo="https://www.xn--rgv465a.top/tvlogo/笑傲江湖.png" group-title="中国-综合",笑傲江湖
 https://live.metshop.top/huya/23865142
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png" group-title="中国-电影",经典电影
@@ -2059,8 +2059,6 @@ http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="台湾-新闻",华视新闻
 http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%BD%B1%E5%89%A7%E5%8F%B0.png" group-title="台湾-综合",民视影剧台
-https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="台湾-新闻",民视新闻台
 http://211.72.174.95:8117/0.ts
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80%E5%8F%B0.png" group-title="台湾-综合",民视第一台
@@ -2085,8 +2083,6 @@ http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670
 http://4gtv.cnlive.club/channel/57ce2e74/index.m3u8?q=1782639885837
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="台湾-综合",民视
 http://211.72.174.95:8115/0.ts
-#EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="台湾-综合",民视旅游台
-https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
 #EXTINF:-1 tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CNN.png" group-title="美国-综合",CNN
 http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/6499/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="美国-娱乐",Discovery Channel

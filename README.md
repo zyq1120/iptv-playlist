@@ -8,13 +8,13 @@ playable; dead lines individually rechecked). Expansion 2026-12-22 added
 ffprobe-verified with video, from CCSH/Guovin/zbds/Collect-IPTV/iptv-org/
 Free-TV/suxuang upstream lists).
 
-- `iptv.m3u` — full list, 1760 entries, 1082 channels. Per channel, lines are
+- `iptv.m3u` — full list, 1758 entries, 1080 channels. Per channel, lines are
   ordered: ffprobe-verified streams first (highest resolution first), then
   playlist-only streams, then IPv6, then first-failure lines kept at the end
   (channels whose IPv4 all failed are kept, not removed, until a second
   consecutive all-fail maintenance). Same channel name is used for all its
   lines, so a player that groups by name shows them as one channel.
-- `iptv-ffprobe-only.m3u` — 1652 entries: only ffprobe-verified IPv4 + IPv6.
+- `iptv-ffprobe-only.m3u` — 1626 entries: only ffprobe-verified IPv4 + IPv6.
   Use this if you only want lines that were proven playable here.
 - `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
   China channels only, two sections in one file distinguished by channel-name
