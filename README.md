@@ -19,17 +19,17 @@ Free-TV/suxuang upstream lists).
 - `iptv-suzhou-mobile-telecom.m3u` — Suzhou (Anhui) optimized edition,
   China channels only, two sections in one file distinguished by channel-name
   suffix, ranked by measurement, not address-type inference (2026-12-22
-  rework): `·移动` (369 channels / 576 entries) keeps only lines measured
+  rework): `·移动` (343 channels / 535 entries) keeps only lines measured
   playable on the Suzhou China Mobile broadband itself (router probe,
-  2026-12-22; segment fetched with >=10KB of real media), fastest first —
+  2027-01-02; segment fetched with >=10KB of real media), fastest first —
   unmeasured or measured-unplayable lines (including all IPv6, which
   measured dead there) do not enter this section; `·电信` (555 channels /
   932 entries) is ranked by each source's hosting network from measured
   DoH + ASN lookup (Telecom-hosted first, then CDN, Unicom, other domestic,
   overseas, Mobile-hosted last), with China Mobile IPv6 (2409:) excluded.
   Up to 3 lines per channel per section, Suzhou local channels
-  (live.ahsz.tv official sources, not yet verified playable — test on
-  Suzhou networks) pinned first. Regenerated from `iptv.m3u` by
+  (live.ahsz.tv official sources; measured unplayable on the Suzhou
+  Mobile router 2027-01-02, kept pinned) pinned first. Regenerated from `iptv.m3u` by
   `build_suzhou.py` as part of daily maintenance.
 - `aptv/line1.m3u` … `aptv/line5.m3u` — Aptv aggregated-config splits.
   Aptv does NOT merge duplicate names inside a single config (it shows 1/1),
